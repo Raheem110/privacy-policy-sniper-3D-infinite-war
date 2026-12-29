@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Sniper 3D Infinite War</title>
+<style>
+body{margin:0;background:#fff;color:#24292f;font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:56px 24px 80px}
+h1{font-size:34px;line-height:1.2;margin:0 0 12px;color:#111}
+.meta{margin:0;padding-bottom:24px;border-bottom:1px solid #d9dde2;color:#57606a}
+h2{font-size:20px;line-height:1.35;margin:36px 0 8px;color:#111}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:24px}
+li{margin:4px 0}
+a{color:#0b57d0;overflow-wrap:anywhere}
+@media(max-width:600px){main{padding:32px 20px 56px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta"><strong>Sniper 3D Infinite War</strong><br>AR infinity Studio<br>Effective date: December 28, 2026</p>
+<h2>1. Introduction</h2>
+<p>This Privacy Policy describes how AR infinity Studio ("we", "us" or "our") handles information when you download or play the mobile game Sniper 3D Infinite War (the "Game").</p>
+<p>The Game does not require an account, and we do not operate servers that store player data.</p>
+<h2>2. Information We Process</h2>
+<p><strong>Information stored on your device.</strong> The Game saves your progress, virtual items, settings and purchase tokens locally on your device. We do not receive this information. If Android backup is enabled, a copy may be stored in your Google account.</p>
+<p><strong>Purchase information.</strong> In-app purchases are processed by Google Play. We do not receive your payment card or bank details. We receive order records from Google Play, such as the order number, product, price, date and country.</p>
+<p><strong>Information collected by advertising partners.</strong> The Game uses Google AdMob to provide rewarded ads. The Google Mobile Ads SDK may automatically collect:</p>
+<ul>
+<li>IP address, which may be used to estimate your general location</li>
+<li>device identifiers, including the Android advertising ID and app set ID</li>
+<li>app and ad interactions, such as app launches, taps and video views</li>
+<li>diagnostic information, such as device model, system version, performance and errors</li>
+</ul>
+<p><strong>Information you provide.</strong> If you contact us, we receive your contact details and the content of your message.</p>
+<h2>3. How We Use Information</h2>
+<p>Information is used to:</p>
+<ul>
+<li>operate the Game and save your progress</li>
+<li>deliver, restore and support purchases</li>
+<li>provide, limit and measure advertising</li>
+<li>prevent fraud and maintain security</li>
+<li>respond to your requests</li>
+<li>comply with legal, tax and accounting obligations</li>
+</ul>
+<h2>4. Advertising</h2>
+<p>Rewarded ads are optional and play only when you choose to watch them. Ads may be requested in advance so that they are ready to play. Depending on your location and choices, ads may be personalized.</p>
+<p>Where required by law, we request your consent before advertising data is used. You can change your choice at any time under AD CHOICES in the Game settings, where available. You can also reset or delete your advertising ID in your device settings.</p>
+<p>Learn how Google uses this information: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
+<h2>5. Notifications</h2>
+<p>With your permission, the Game sends reminders about rewards, missions and shop items. Reminders are scheduled on your device and do not require any data to be sent to us. You can turn them off at any time in the Game settings or in your device settings.</p>
+<h2>6. How Information Is Shared</h2>
+<p>We do not sell your personal information for money. Information may be shared with:</p>
+<ul>
+<li>Google and its advertising partners, to provide and measure ads</li>
+<li>Google Play, to process purchases</li>
+<li>public authorities, where required by law</li>
+</ul>
+<p>Google processes information under its own privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<h2>7. Legal Bases</h2>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, information is processed on the basis of your consent (personalized ads and notifications), the performance of a contract (purchases), legal obligations (tax and accounting records) and legitimate interests (security, fraud prevention and support).</p>
+<h2>8. Data Retention and Deletion</h2>
+<p>Information stored on your device is kept until you clear the Game's data or uninstall the Game. Backup copies can be deleted in your Google account. Doing so permanently removes your progress and coins.</p>
+<p>Order records are kept for as long as tax and accounting laws require. Support messages are kept for no longer than 24 months, and you may ask us to delete them earlier. Google determines how long advertising data is kept.</p>
+<h2>9. Your Rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, delete, restrict or transfer your personal information, to object to its processing, to withdraw your consent, and to lodge a complaint with a data protection authority.</p>
+<p>Residents of California and certain other US states may opt out of the sharing of personal information for targeted advertising through AD CHOICES, where available, or by deleting their advertising ID.</p>
+<p>To exercise your rights, contact us as described below. Requests about advertising data can also be made directly to Google.</p>
+<h2>10. Children's Privacy</h2>
+<p>The Game is not directed to children under 13, or under the higher minimum age that applies in your country. We do not knowingly collect personal information from children. If you believe that a child has provided us with personal information, please contact us and we will delete it.</p>
+<h2>11. Security and International Transfers</h2>
+<p>Game data is kept in the private storage of the Game on your device. No method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
+<p>Google may process information in countries other than your own, including the United States, subject to the safeguards described in its privacy policy.</p>
+<h2>12. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. The current version is always identified by the effective date above. We will give notice of material changes in the Game or on its Google Play page.</p>
+<h2>13. Contact Us</h2>
+<p>AR infinity Studio</p>
+<p>For privacy questions or requests, please contact us at: <a href="mailto:supportarsd@gmail.com">supportarsd@gmail.com</a></p>
+</main>
+</body>
+</html>
